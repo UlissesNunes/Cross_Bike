@@ -175,7 +175,7 @@ position: relative;}
     flex-shrink: 0;
     margin-right: 100px;
 }
-main{
+.miolo{
     background-color: #ffffff;
     display: flex;
     justify-content: center;
@@ -258,9 +258,6 @@ justify-content: center;
 .manual-nav:hover{
     background-color: white;
     transition: all .5s ease;}
-.manual-nav:checked{
-    background-color: white;
-    transition: all .5s ease;} 
 .manual-nav:not(:last-child) {margin-right: 10px;}
 #radio1:checked ~ .first {margin-left: 0%;}
 #radio2:checked ~ .first {margin-left: -25%;}
@@ -286,7 +283,7 @@ justify-content: center;
 #radio4:checked ~ .navegacao-auto-slide .auto-nav-4 {opacity: .7;background-color: var(--cor-amarelalogo);}
 .aspect{aspect-ratio: 16/9;}
 article p {padding-top: 15px;}
- main.home p , main.sobre p {
+ .miolo.home p , .miolo.sobre p {
     flex: auto;
     text-align: justify;
     line-height: 1.80;
@@ -337,7 +334,7 @@ img {filter: contrast(110%);}
     transform: scale(1.01);
     transition: all .3s linear;
     cursor: pointer;}
-main p {
+.miolo p {
     color: #000;
     text-align: justify;
     padding: 5px;
@@ -588,17 +585,6 @@ span {
     opacity: 1;
     color: var(--cor-vermelhoclaro) !important;
     transition: all .4s linear;}
-section #Serviços {
-    display: flex;
-    justify-content: center;
-    width: 100%;
-    max-width: 1200px;
-    height: 100%;
-    margin: 0 auto;
-    padding: 0 0 0 0;
-    text-align: center;    
-
-}
 #Serviços .link-ultra-periférico a {
     display: block;
     text-align: left;
@@ -1081,18 +1067,6 @@ span#mais > img {
     color: var(--cor-vermelhoescuro);
     text-align: center;
     font-weight: bold;}
-section #Sobre {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    width: 100%;
-    max-width: 1200px;
-    height: fit-content;
-   padding: 0 20px;
-    text-align: center;
-    border-radius: 2em;
-    background-color: rgb(0, 0, 0);}
 article p {
     padding: 0 20px;
     line-height: 1.5em;}
@@ -1255,7 +1229,7 @@ h2.destaque {
     font-weight: bold;
     text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.173) ;
 }
-main .contato{background-color: var(--cor-vermelhoescuro);}
+.miolo .contato{background-color: var(--cor-vermelhoescuro);}
 .footer-mobile {
     padding: 10px;
     background-color: var(--cor-vermelhoescuro);

@@ -40,18 +40,18 @@
       border-radius: 1%;
       max-width: calc(100% - 17px);
     }
-  main {
+  .miolo {
     max-width: 850px;
     padding: 0 10px; 
     margin: 0 auto;
    }
-main h1 {
+.miolo h1 {
     font-size: 3em;
   }
     #slogan {
     font-size: 1.6em;
   }
-  main p {
+  .miolo p {
     font-size: 1.1em; 
   }
   .div-imagem-satisfação .img-home {
@@ -189,14 +189,12 @@ main h1 {
       width: 90%;
       height: 80%;    
       }
-      main.contato{
+      .miolo.contato{
         background-color: var(--cor-vermelhoescuro);
         box-shadow: none;
         margin-top: -5px;
-        padding-top: -0px; 
       }
       article.contato-mapa {
-       padding-top: -30px;
         width: 90%;
         height: 100%;
         margin: 0 auto;
@@ -475,7 +473,7 @@ hr {
     overflow: hidden;
    }
     .imgagem-one-slide img {width: 100%; margin: 0 auto;}
-    main {
+    .miolo {
     max-width: 800px;
     padding: 0 10px;
   }
@@ -483,7 +481,6 @@ hr {
         width: 100%;
         padding: 0 10px;}
     article.contato-mapa {
-       padding-top: -30px;
         width: 96%;
         height: 100%;
         margin: 0 auto;
@@ -491,16 +488,15 @@ hr {
         margin: 0 auto;
       }
     #Home {margin-bottom: 40px;}
-    main h1 {font-size: 3.5em;}
+    .miolo h1 {font-size: 3.5em;}
     #slogan {font-size: 2em;}
-    main p {font-size: 1.3em;}
+    .miolo p {font-size: 1.3em;}
 .div-imagem-satisfação {
     display: flex;
     justify-content: center;
     align-items: center;
     margin: 5px 0;
     flex-flow: row nowrap;
-  }
   }
  .div-imagem-satisfação .img-home {
     width:250px;
@@ -539,6 +535,7 @@ hr {
   .depoimentos-D h2 {
     font-size: 1.6em;
     padding: 10px;
+  }
   }
   @media screen and (min-width: 1200px) {
 
@@ -608,10 +605,10 @@ position: relative;
     #Sobre p {
       padding: 0 25px;
     }
-    main {max-width: 900px;}
+    .miolo {max-width: 900px;}
     .div-imagem-satisfação > .img-home , .div-imagem-satisfação > .img-bike-secund {display: none;}
 
- main.home p , main.sobre p, .on {
+ .miolo.home p , .miolo.sobre p, .on {
     flex: auto;
     text-align: justify;
     line-height: 1.75;
@@ -654,7 +651,7 @@ p.on {
         max-width: 1200px;
         margin-top: 15px;
     }
-    main p {
+    .miolo p {
         margin: 2px 0;  
     }
    .div-imagem-satisfação .satisfa {
@@ -711,10 +708,10 @@ p.on {
     .container-banner {max-width: 3200px;}
     .banner {width: 100%;}
     #Home {padding: 30px 0;}
-    main {max-width: 1000px; }
-    main h1 {font-size: 3.1em;}
+    .miolo {max-width: 1000px; }
+    .miolo h1 {font-size: 3.1em;}
     #slogan {font-size: 1.7em;}
-    main p {padding: 0 7%;
+    .miolo p {padding: 0 7%;
     font-size: 1.25em;}
     .produto-item {
         height: 100%;
