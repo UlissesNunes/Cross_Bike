@@ -6,9 +6,12 @@
 
     if (!btnHamburguer || !sidebarNav) return;
 
+    sidebarNav.inert = true;
+
     function abrirSidebar() {
         sidebarNav.classList.add('sidebar--aberta');
         sidebarOverlay.classList.add('sidebar--aberta');
+        sidebarNav.inert = false;
         sidebarNav.setAttribute('aria-hidden', 'false');
         btnHamburguer.setAttribute('aria-expanded', 'true');
         btnHamburguer.classList.add('ativo');
@@ -20,6 +23,7 @@
         sidebarNav.classList.remove('sidebar--aberta');
         sidebarOverlay.classList.remove('sidebar--aberta');
         sidebarNav.setAttribute('aria-hidden', 'true');
+        sidebarNav.inert = true;
         btnHamburguer.setAttribute('aria-expanded', 'false');
         btnHamburguer.classList.remove('ativo');
         document.body.style.overflow = '';

@@ -120,9 +120,24 @@
     secoes.forEach((secao) => observador.observe(secao));
   }
 
+  function iniciarVideos() {
+    document.querySelectorAll('[data-video]').forEach((botao) => {
+      botao.addEventListener('click', () => {
+        const iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(botao.dataset.video) + '?autoplay=1&rel=0&modestbranding=1';
+        iframe.title = botao.dataset.titulo || 'Vídeo';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        iframe.className = 'video-capa__player';
+        botao.replaceWith(iframe);
+      }, { once: true });
+    });
+  }
+
   function iniciar() {
     iniciarCarrossel();
     iniciarMenuAncoras();
+    iniciarVideos();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);

@@ -2113,3 +2113,93 @@ section#Contato.contato {
     padding: 56px 24px 34px;
   }
 }
+
+.sobre-botao {
+  background-color: var(--cor-amarelalogo, #eccb25);
+  color: var(--cor-vermelhoescuro, #620b0b);
+}
+
+.sobre-botao:hover,
+.sobre-botao:focus-visible {
+  background-color: var(--cor-vermelhoescuro, #620b0b);
+  color: #fff;
+}
+
+.produto-item-vip[data-id] .produto-midia img {
+  object-fit: contain;
+}
+
+.video-capa {
+  position: relative;
+  display: block;
+  width: 98%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 16px;
+  background: #120202;
+  cursor: pointer;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.video-capa img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease, opacity 0.3s ease;
+}
+
+.video-capa__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: var(--cor-vermelhoclaro, #be3537);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  transform: translate(-50%, -50%);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.video-capa__play::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  border-top: 13px solid transparent;
+  border-bottom: 13px solid transparent;
+  border-left: 21px solid #fff;
+  transform: translate(-50%, -50%);
+}
+
+.video-capa:hover img {
+  transform: scale(1.04);
+  opacity: 0.85;
+}
+
+.video-capa:hover .video-capa__play,
+.video-capa:focus-visible .video-capa__play {
+  background: var(--cor-vermelhoescuro, #620b0b);
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.video-capa:focus-visible {
+  outline: 3px solid var(--cor-amarelalogo, #eccb25);
+  outline-offset: 3px;
+}
+
+.video-capa__player {
+  display: block;
+  width: 98%;
+  max-width: 900px;
+  height: auto;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 16px;
+}
