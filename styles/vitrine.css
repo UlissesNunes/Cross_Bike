@@ -1598,16 +1598,28 @@ header.header--rolado {
 
 .revelar {
   opacity: 0;
-  transform: translateY(30px);
+  transform: translateY(25px);
   transition: opacity 0.75s cubic-bezier(0.2, 0.65, 0.3, 1), transform 0.75s cubic-bezier(0.2, 0.65, 0.3, 1);
 }
 
-.revelar--esquerda {
-  transform: translateX(-40px);
+.revelar--esquerda,
+.revelar--direita {
+  transform: translateY(25px);
 }
 
-.revelar--direita {
-  transform: translateX(40px);
+@media (min-width: 1024px) {
+  .revelar--esquerda {
+    transform: translateX(-40px);
+  }
+
+  .revelar--direita {
+    transform: translateX(40px);
+  }
+}
+
+#conteudo,
+.rodape {
+  overflow-x: clip;
 }
 
 .revelar--zoom {
