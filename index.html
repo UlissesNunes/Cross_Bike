@@ -36,7 +36,9 @@
     <link rel="stylesheet" href="./styles/carrinho.css">
     <link rel="stylesheet" href="./styles/vitrine.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;icon_names=arrow_forward,arrow_forward_ios,build,business_center,call,credit_card,description,gavel,handyman,location_on,lock,mail,payments,pedal_bike,photo_camera,schedule,settings,smartphone,storefront,straighten,tire_repair,verified">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="preload" as="image" href="./imagens/crossbike-public.webp" fetchpriority="high">
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"></noscript>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5TJXHFBBTB"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -319,20 +321,39 @@
       </div>
     </header>
     <div class="sidebar-overlay" id="sidebar-overlay"></div>
-    <nav class="sidebar-nav" id="sidebar-nav" aria-label="Menu lateral" aria-hidden="true">
+    <nav class="sidebar-nav menu-lateral" id="sidebar-nav" aria-label="Menu lateral" aria-hidden="true">
+      <canvas class="fundo-animado" aria-hidden="true"></canvas>
       <div class="sidebar-cabecalho">
-        <img src="imagens/crossbike-redimensionada.webp" alt="Logo Oficina CrossBike" class="sidebar-logo" width="72" height="72" loading="lazy">
-        <button class="sidebar-fechar" id="sidebar-fechar" aria-label="Fechar menu">&times;</button>
+        <img src="imagens/crossbike-redimensionada.webp" alt="Logo Oficina CrossBike" class="sidebar-logo" width="344" height="181" loading="lazy">
+        <button class="sidebar-fechar" id="sidebar-fechar" aria-label="Fechar menu"><span class="sidebar-fechar__texto">Fechar</span><span class="sidebar-fechar__x" aria-hidden="true">&times;</span></button>
       </div>
-      <ul>
-        <li class="nav"><a href="#Home">Início</a></li>
-        <li class="nav"><a href="#Serviços">Bikes e peças</a></li>
-        <li class="nav"><a href="#oficina">Oficina</a></li>
-        <li class="nav"><a href="#Sobre">Sobre</a></li>
-        <li class="nav"><a href="#Contato">Contato</a></li>
-        <li class="nav"><a href="pages/nossasbikes.html">Todas as bikes</a></li>
-        <li class="nav"><a href="pages/nossositens.html">Peças e acessórios</a></li>
+      <ul class="menu-lateral__links">
+        <li class="nav"><a href="#Home"><span class="menu-lateral__num" aria-hidden="true">01</span>Início</a></li>
+        <li class="nav"><a href="#Serviços"><span class="menu-lateral__num" aria-hidden="true">02</span>Bikes e peças</a></li>
+        <li class="nav"><a href="#oficina"><span class="menu-lateral__num" aria-hidden="true">03</span>Oficina</a></li>
+        <li class="nav"><a href="#Sobre"><span class="menu-lateral__num" aria-hidden="true">04</span>Sobre</a></li>
+        <li class="nav"><a href="#Contato"><span class="menu-lateral__num" aria-hidden="true">05</span>Contato</a></li>
       </ul>
+      <p class="menu-lateral__rotulo">Loja online</p>
+      <ul class="menu-lateral__loja">
+        <li><a href="pages/nossasbikes.html">Todas as bikes<span aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="pages/nossositens.html">Peças e acessórios<span aria-hidden="true">&rarr;</span></a></li>
+      </ul>
+      <div class="menu-lateral__rodape">
+        <div class="menu-lateral__info">
+          <a href="https://wa.me/5571987261711?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CrossBike%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" class="menu-lateral__bloco">
+            <span class="menu-lateral__legenda">WhatsApp</span>
+            <strong>(71) 98726-1711</strong>
+          </a>
+          <div class="menu-lateral__bloco">
+            <span class="menu-lateral__legenda">Horário</span>
+            <strong>Seg a sáb</strong>
+            <strong>8h30 às 18h30</strong>
+          </div>
+        </div>
+        <p class="menu-lateral__status" data-status-loja hidden></p>
+        <p class="menu-lateral__endereco">Rua das Árvores, S/N · Vila de Abrantes, Camaçari</p>
+      </div>
     </nav>
     <div class="slider-principal-home" aria-label="Fotos da loja">
       <div class="slides-inputs">
@@ -386,7 +407,7 @@
           <div class="hero__vitrine">
             <span class="hero__circulo" aria-hidden="true"></span>
             <span class="hero__anel" aria-hidden="true"></span>
-            <a href="#produto-ecos-azul-preto-29" class="hero__bike" tabindex="-1"><img src="./produtos-bikes/bike-aro29-ecos-azul-preto.webp" alt="Bicicleta Ecos azul e preto aro 29" width="780" height="585" loading="eager" fetchpriority="high" decoding="async"></a>
+            <a href="#produto-ecos-azul-preto-29" class="hero__bike" tabindex="-1"><img src="./produtos-bikes/bike-aro29-ecos-azul-preto.webp" alt="Bicicleta Ecos azul e preto aro 29" width="780" height="585" loading="eager" decoding="async"></a>
             <a href="#produto-ecos-azul-preto-29" class="hero-oferta" data-id="ecos-azul-preto-29">
               <span class="hero-oferta__rotulo">Oferta da semana</span>
               <span class="hero-oferta__nome">Bicicleta Ecos azul e preto | aro 29</span>
@@ -524,7 +545,7 @@
             <div class="conteudo">
               <p class="rotulo-secao rotulo-secao--centro">Loja online</p>
               <h2 class="titulo-secao" id="titulo-produtos">Bikes, peças e acessórios</h2>
-              
+              <p class="intro-secao">Bicicletas aro 16, 20, 24, 26 e 29 das marcas Caloi Ceci, Evolo, Ecos e outras, além de peças para manter sua bike rodando. Os preços já mostram o desconto no Pix.</p>
               <div class="links-cta">
                 <a href="pages/nossasbikes.html" class="bike">Todas as bikes</a>
                 <a href="https://wa.me/c/557187261711" target="_blank" rel="noopener noreferrer" aria-label="Catálogo da CrossBike no WhatsApp"><img src="adicionais/icons8-whatsapp.gif" alt="" class="ctaWhats" width="25" height="25"></a>
@@ -1575,7 +1596,10 @@
               <span class="especsobre">A loja há cerca de uma década (2015)</span>
             </span>
             <div class="img-centro-sobre">
-              <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Hg30DSCm5Aw?autoplay=1&amp;mute=1&amp;controls=0&amp;modestbranding=1&amp;rel=0" title="Vídeo da Oficina CrossBike" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <button type="button" class="video-capa" data-video="Hg30DSCm5Aw" data-titulo="Vídeo da Oficina CrossBike" aria-label="Assistir ao vídeo da Oficina CrossBike">
+                <img src="https://i.ytimg.com/vi/Hg30DSCm5Aw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <span class="video-capa__play" aria-hidden="true"></span>
+              </button>
             </div>
           </article>
         </div>
